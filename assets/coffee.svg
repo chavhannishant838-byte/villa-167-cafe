@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Cappuccino illustration">
+  <rect width="800" height="600" rx="32" fill="#20140e"/>
+  <rect x="180" y="150" width="440" height="300" rx="26" fill="#f6dca1"/>
+  <rect x="220" y="190" width="360" height="220" rx="24" fill="#7a3f1d"/>
+  <rect x="260" y="220" width="280" height="150" rx="18" fill="#fff5db"/>
+  <rect x="300" y="100" width="180" height="70" rx="20" fill="#d4a24c"/>
+  <path d="M390 235c-55 0-100 45-100 100 0 20 6 40 18 56h164c12-16 18-36 18-56 0-55-45-100-100-100z" fill="#8c4f24"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Cafe interior illustration">
+  <rect width="1600" height="900" fill="#1a1207"/>
+  <rect y="590" width="1600" height="310" fill="#2f2117"/>
+  <rect x="140" y="240" width="560" height="320" rx="28" fill="#4e3422" opacity="0.95"/>
+  <rect x="190" y="290" width="460" height="220" rx="20" fill="#f4d59b" opacity="0.9"/>
+  <rect x="930" y="200" width="420" height="360" rx="34" fill="#2b1d12"/>
+  <rect x="980" y="250" width="320" height="260" rx="24" fill="#ffcb74" opacity="0.92"/>
+  <circle cx="1220" cy="370" r="110" fill="#d4a24c" opacity="0.85"/>
+  <circle cx="1220" cy="370" r="70" fill="#f7e6b8" opacity="0.9"/>
+  <rect x="270" y="560" width="180" height="18" rx="9" fill="#d4a24c"/>
+  <rect x="970" y="590" width="220" height="16" rx="8" fill="#d4a24c"/>
+  <path d="M210 500h270" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity="0.45"/>
+  <path d="M780 250c80 30 134 100 134 190" stroke="#d4a24c" stroke-width="16" stroke-linecap="round" opacity="0.7"/>
+</svg>

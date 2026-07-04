@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Pasta illustration">
+  <rect width="800" height="600" rx="32" fill="#19110d"/>
+  <rect x="130" y="160" width="540" height="300" rx="26" fill="#4d2f1f"/>
+  <path d="M250 380c0-104 70-180 150-180s150 76 150 180" fill="#f3dca6"/>
+  <rect x="240" y="190" width="320" height="120" rx="60" fill="#fff5db"/>
+  <circle cx="320" cy="250" r="22" fill="#d4a24c"/>
+  <circle cx="430" cy="250" r="22" fill="#d4a24c"/>
+  <circle cx="375" cy="220" r="18" fill="#d4a24c"/>
+  <rect x="290" y="100" width="220" height="70" rx="20" fill="#d4a24c"/>
+</svg>
